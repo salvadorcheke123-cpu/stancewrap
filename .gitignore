@@ -1,0 +1,14 @@
+# Solo se publica lo que usa la página
+/*
+!/.gitignore
+!/index.html
+!/img/
+/img/alta/
+/img/*.md
+/img/compartir.webp
+/img/van-makao-wrap.webp
+/img/hyundai-rojo.webp
+/img/ford-rojo.webp
+/img/mercedes-gle.webp
+/img/ford-negro-naranja.webp
+/img/ford-gris-frente.webp
