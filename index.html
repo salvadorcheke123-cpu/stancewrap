@@ -118,6 +118,10 @@
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.vehicle{will-change:auto}.service-list li.reveal-wait{opacity:1;transform:none}}
     legend .examples{margin-left:8px;font-weight:400;opacity:.72}.more-colors{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:6px}
   </style>
+<style id="margenes">
+    /* Márgenes tipo Snowball: 1200 px de contenido; solo la portada va de orilla a orilla. */
+    @media(min-width:1001px){:root{--page:max(clamp(40px,8.34vw,120px),calc((100vw - 1200px)/2))}.section{padding-block:104px}.section-heading h2{font-size:clamp(38px,4.2vw,60px)}.sim-layout{gap:56px}.wrap-layout{gap:60px}#color-options{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:0;max-width:356px}#color-options .swatch{width:100%;max-width:44px;height:44px;padding:0}#color-options .swatch[aria-pressed="true"]::after{left:calc(50% - 5px);top:calc(50% - 5px)}}
+  </style>
 </head>
 <body>
 <a class="skip" href="#ppf">Saltar al laboratorio de protección</a>
