@@ -116,6 +116,7 @@
     }
     @media(max-width:380px){.hero-intro h1{font-size:39px}.vehicle-info h2{font-size:18px}.vehicle-info .separator{margin-inline:7px}.header .button{padding-inline:17px}.swatch{width:39px}.swatches{gap:3px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.vehicle{will-change:auto}.service-list li.reveal-wait{opacity:1;transform:none}}
+    legend .examples{margin-left:8px;font-weight:400;opacity:.72}.more-colors{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;font-size:14px;font-weight:600;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:6px}
   </style>
 </head>
 <body>
@@ -202,7 +203,7 @@
       <div class="car-view wrap-view" id="wrap-view"><picture><source srcset="img/recorte-mercedes-gle-480.webp 480w, img/recorte-mercedes-gle-720.webp 720w, img/recorte-mercedes-gle-960.webp 960w, img/recorte-mercedes-gle-1280.webp 1280w, img/recorte-mercedes-gle.webp 1774w" sizes="(max-width:1000px) 92vw, 66vw" type="image/webp"><img src="img/recorte-mercedes-gle.png" alt="Simulación de color y acabado de wrap sobre el Mercedes GLE" width="1774" height="887" loading="lazy" decoding="async"></picture><canvas id="wrap-canvas" aria-hidden="true"></canvas></div>
       <div class="caption"><span>Tu combinación</span><span id="wrap-caption">Gris nardo / Satinado</span></div>
     </div><div class="control-panel">
-      <fieldset><legend>Elige un color</legend><div class="swatches" id="color-options">
+      <fieldset><legend>Elige un color <span class="examples">Algunos ejemplos</span></legend><div class="swatches" id="color-options">
         <button class="swatch" data-color="#232426" data-name="Negro" style="--swatch:#232426" aria-label="Negro" aria-pressed="false"></button>
         <button class="swatch" data-color="#a1a7a7" data-name="Gris nardo" style="--swatch:#a1a7a7;--tick:#151515" aria-label="Gris nardo" aria-pressed="true"></button>
         <button class="swatch" data-color="#e6e4d9" data-name="Blanco perla" style="--swatch:linear-gradient(120deg,#bdb9aa,#fffef0,#d1cec7);--tick:#151515" aria-label="Blanco perla" aria-pressed="false"></button>
@@ -210,7 +211,7 @@
         <button class="swatch" data-color="#b9232b" data-name="Rojo" style="--swatch:#b9232b" aria-label="Rojo" aria-pressed="false"></button>
         <button class="swatch" data-color="#41634c" data-name="Verde" style="--swatch:#41634c" aria-label="Verde" aria-pressed="false"></button>
         <button class="swatch" data-color="#ffc21a" data-name="Amarillo Stance" style="--swatch:#ffc21a;--tick:#151515" aria-label="Amarillo Stance" aria-pressed="false"></button>
-      </div></fieldset>
+      </div><a class="more-colors" href="https://wa.me/524445397224?text=Hola%20Stancewrap%2C%20busco%20un%20color%20que%20no%20vi%20en%20la%20p%C3%A1gina%20para%20el%20wrap%20de%20mi%20auto.%20%C2%BFQu%C3%A9%20opciones%20manejan%3F" target="_blank" rel="noopener noreferrer">¿Buscas otro color?</a></fieldset>
       <p class="color-name" id="color-name" aria-live="polite">Gris nardo</p>
       <fieldset><legend>El acabado hace la diferencia</legend><div class="finish-options" id="finish-options"><button data-finish="mate" aria-pressed="false">Mate</button><button data-finish="brillante" aria-pressed="false">Brillante</button><button data-finish="satinado" aria-pressed="true">Satinado</button></div></fieldset>
       <p class="finish-caption"><span class="finish-sample" id="finish-sample" data-finish="satinado" aria-hidden="true"></span><span id="finish-description">Reflejos suaves, entre mate y brillante.</span></p>
